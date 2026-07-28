@@ -22,10 +22,46 @@ body {
   line-height: 1.6;
 }
 
+:lang(zh-Hant) body {
+  font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", Inter, ui-sans-serif, system-ui, sans-serif;
+  line-height: 1.75;
+}
+
 main {
   width: min(1080px, calc(100% - 40px));
   margin: 0 auto;
   padding: 88px 0 64px;
+}
+
+.language-switch {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-bottom: 28px;
+}
+
+.language-switch a,
+.language-switch span {
+  min-width: 54px;
+  padding: 6px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: .78rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.language-switch a:hover {
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--line));
+  color: var(--text);
+}
+
+.language-switch .active {
+  border-color: color-mix(in srgb, var(--accent) 60%, var(--line));
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  color: var(--accent);
 }
 
 .eyebrow {
@@ -379,6 +415,7 @@ footer {
 
 @media (max-width: 700px) {
   main { padding-top: 56px; }
+  .language-switch { margin-bottom: 20px; }
   .grid { grid-template-columns: 1fr; }
   .report-card { align-items: start; flex-direction: column; }
   .kpi-grid, .pathway-grid, .funnel, .idea-grid, .debate-grid, .capital-grid, .timeline { grid-template-columns: 1fr; }

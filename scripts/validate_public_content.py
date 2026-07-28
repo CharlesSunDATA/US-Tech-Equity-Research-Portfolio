@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+import posixpath
 import re
 import sys
 from pathlib import Path
@@ -95,9 +96,57 @@ def validate_manifest(errors: list[str]) -> None:
         approved_targets.add(target)
 
 
+def validate_bilingual_pages(errors: list[str]) -> None:
+    """Require a complete, reciprocal English and Traditional Chinese page pair."""
+    docs = ROOT / "docs"
+    page_pairs = [(docs / "index.html", docs / "zh" / "index.html")]
+    page_pairs.extend(
+        (english, docs / "zh" / "reports" / english.name)
+        for english in sorted((docs / "reports").glob("*.html"))
+    )
+
+    for english, chinese in page_pairs:
+        english_relative = english.relative_to(ROOT)
+        chinese_relative = chinese.relative_to(ROOT)
+        if not english.is_file():
+            errors.append(f"English page is missing: {english_relative}")
+            continue
+        if not chinese.is_file():
+            errors.append(f"Traditional Chinese page is missing: {chinese_relative}")
+            continue
+
+        english_text = english.read_text(encoding="utf-8")
+        chinese_text = chinese.read_text(encoding="utf-8")
+        english_to_chinese = posixpath.relpath(
+            chinese_relative.as_posix(),
+            start=english_relative.parent.as_posix(),
+        )
+        chinese_to_english = posixpath.relpath(
+            english_relative.as_posix(),
+            start=chinese_relative.parent.as_posix(),
+        )
+        if '<html lang="en">' not in english_text:
+            errors.append(f"English lang attribute is missing: {english_relative}")
+        if '<html lang="zh-Hant">' not in chinese_text:
+            errors.append(f"Traditional Chinese lang attribute is missing: {chinese_relative}")
+        if 'class="language-switch"' not in english_text:
+            errors.append(f"Language switch is missing: {english_relative}")
+        if 'class="language-switch"' not in chinese_text:
+            errors.append(f"Language switch is missing: {chinese_relative}")
+        if f'href="{english_to_chinese}"' not in english_text:
+            errors.append(f"English page does not link to its Chinese pair: {english_relative}")
+        if f'href="{chinese_to_english}"' not in chinese_text:
+            errors.append(f"Chinese page does not link to its English pair: {chinese_relative}")
+        if 'hreflang="zh-Hant"' not in english_text:
+            errors.append(f"Chinese alternate metadata is missing: {english_relative}")
+        if 'hreflang="en"' not in chinese_text:
+            errors.append(f"English alternate metadata is missing: {chinese_relative}")
+
+
 def main() -> int:
     errors: list[str] = []
     validate_manifest(errors)
+    validate_bilingual_pages(errors)
 
     for path in iter_files():
         relative = path.relative_to(ROOT)

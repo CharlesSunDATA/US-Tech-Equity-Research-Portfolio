@@ -13,6 +13,14 @@
       "research_date": "2026-07-28",
       "source_level": "A",
       "publication_scope": "original_public_research"
+    },
+    {
+      "path": "docs/reports/micron-hbm-memory-cycle-investment-case.html",
+      "approved": true,
+      "title": "Micron: HBM and the Memory Cycle",
+      "research_date": "2026-07-28",
+      "source_level": "A",
+      "publication_scope": "original_public_research"
     }
   ]
 }

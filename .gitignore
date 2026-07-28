@@ -1,0 +1,23 @@
+.DS_Store
+.env
+.env.*
+*.log
+*.key
+*.pem
+*.p12
+__pycache__/
+*.pyc
+
+# Private or unapproved material
+private/
+licensed/
+broker-research/
+raw-exports/
+source-documents/
+transcripts/
+models-private/
+
+# Local sync state
+.sync-state/
+sync/inbox/
+sync/rejected/

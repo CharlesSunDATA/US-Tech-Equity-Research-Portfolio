@@ -37,6 +37,14 @@
       "research_date": "2026-07-29",
       "source_level": "A",
       "publication_scope": "original_public_research"
+    },
+    {
+      "path": "docs/reports/ai-data-centre-800vdc-powi-vs-vicr.html",
+      "approved": true,
+      "title": "AI Data Centre 800VDC: POWI vs VICR",
+      "research_date": "2026-07-29",
+      "source_level": "A",
+      "publication_scope": "original_public_research"
     }
   ]
 }

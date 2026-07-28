@@ -5,5 +5,14 @@
     "google_drive": "private_sources_and_models",
     "github": "approved_public_output_only"
   },
-  "approved_items": []
+  "approved_items": [
+    {
+      "path": "docs/reports/vera-rubin-supply-chain-winners.html",
+      "approved": true,
+      "title": "NVIDIA Vera Rubin Supply Chain Winners",
+      "research_date": "2026-07-28",
+      "source_level": "A",
+      "publication_scope": "original_public_research"
+    }
+  ]
 }

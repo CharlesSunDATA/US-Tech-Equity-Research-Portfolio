@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A thematic initiation comparing Power Integrations and Vicor across the AI data-centre 800VDC power chain.">
+  <title>AI Data Centre 800VDC: POWI vs VICR</title>
+  <link rel="canonical" href="https://charlessundata.github.io/US-Tech-Equity-Research-Portfolio/reports/ai-data-centre-800vdc-powi-vs-vicr.html">
+  <link rel="alternate" hreflang="en" href="https://charlessundata.github.io/US-Tech-Equity-Research-Portfolio/reports/ai-data-centre-800vdc-powi-vs-vicr.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://charlessundata.github.io/US-Tech-Equity-Research-Portfolio/zh/reports/ai-data-centre-800vdc-powi-vs-vicr.html">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body class="report-page">
+  <main>
+    <nav class="language-switch" aria-label="Language">
+      <span class="active" aria-current="page">EN</span>
+      <a lang="zh-Hant" hreflang="zh-Hant" href="../zh/reports/ai-data-centre-800vdc-powi-vs-vicr.html">中文</a>
+    </nav>
+    <a class="back" href="../index.html">← US Tech Equity Research Portfolio</a>
+    <p class="eyebrow">AI Power Architecture Research</p>
+    <h1>AI Data Centre 800VDC: POWI vs VICR</h1>
+    <p class="lead">800VDC is not one component or one winner. Power Integrations is building high-voltage GaN and auxiliary-power exposure at the rack input; Vicor is monetising high-density conversion and power-delivery IP closer to compute. The investment question is which evidence is real, which revenue is imminent, and how much is already priced in.</p>
+
+    <div class="meta-strip">
+      <span>Research date: 29 July 2026</span>
+      <span>Prices: POWI $59.40 · VICR $192.27</span>
+      <span>Financial periods: POWI Q1 · VICR Q2 2026</span>
+      <span>Next catalyst: POWI Q2, 5 August 2026</span>
+      <span>Underwriting: Thematic watchlist initiation</span>
+      <span>Evidence confidence: High</span>
+    </div>
+
+    <div class="callout">
+      <strong>PM answer.</strong> Keep both names on the AI-power watchlist, but do not treat them as interchangeable 800VDC exposures. POWI has the cleaner direct ecosystem evidence: NVIDIA publicly lists Power Integrations as an 800VDC partner, and POWI has released 1700V PowiGaN auxiliary-power reference designs for Kyber. The revenue is not yet visible and management says the broader high-voltage opportunity is a couple of years away. VICR has the stronger current monetisation evidence—Q2 net revenue rose 49% year over year excluding the prior-year legal settlement, royalty revenue nearly tripled, and backlog rose 145%—but its current results are not direct proof of NVIDIA 800VDC content. At today’s valuation, VICR has the better operating momentum and POWI the clearer near-term evidence event; neither clears a full ownership recommendation.
+    </div>
+
+    <div class="kpi-grid" aria-label="800VDC investment snapshot">
+      <div class="kpi"><span class="number">2027</span><span class="label">NVIDIA target for Kyber-era full-scale 800VDC production</span></div>
+      <div class="kpi"><span class="number">49%</span><span class="label">VICR Q2 net-revenue growth, excluding settlement</span></div>
+      <div class="kpi"><span class="number">2 yrs+</span><span class="label">POWI broader high-voltage revenue timing</span></div>
+      <div class="kpi"><span class="number">17.7×</span><span class="label">VICR EV / trailing net revenue</span></div>
+    </div>
+
+    <section>
+      <p class="micro">Variant perception</p>
+      <h2>The named partner is earlier; the faster monetiser is less directly proven</h2>
+      <div class="debate-grid">
+        <article>
+          <span class="tag status-a">POWI</span>
+          <h3>Direct 800VDC validation, small initial socket</h3>
+          <p>Power Integrations appears on NVIDIA’s published 800VDC partner list and has designs optimised for Kyber. The most concrete near-term products are 15W and 35W auxiliary supplies—important control and housekeeping functions, but small relative to a megawatt rack’s main power path.</p>
+        </article>
+        <article>
+          <span class="tag status-b">VICR</span>
+          <h3>Current AI-power economics, indirect 800VDC proof</h3>
+          <p>Vicor’s high-performance-compute demand, VPD modules, new licensing and backlog are already visible in revenue. Vicor is not on NVIDIA’s current published partner list. Absence from that list is not proof of no involvement, but the report therefore treats direct Kyber exposure as unverified.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <p class="micro">Architecture map</p>
+      <h2>Where each company sits in the power chain</h2>
+      <div class="funnel">
+        <div class="advance">
+          <h3>Facility: AC → 800VDC</h3>
+          <p>Central rectification, solid-state transformers, switchgear and energy storage. POWI can participate through high-voltage PowiGaN and gate drivers; large electrical and power-system vendors own much of the system value.</p>
+        </div>
+        <div class="gated">
+          <h3>Rack input: 800VDC → intermediate rails</h3>
+          <p>High-voltage conversion, protection and auxiliary supplies. POWI’s 1700V InnoMux-2 designs serve control circuitry; Vicor’s fixed-ratio converter architecture may address higher-power conversion depending on customer design.</p>
+        </div>
+        <div class="unproven">
+          <h3>Board / processor: rail → core voltage</h3>
+          <p>Extremely high current density near GPUs, TPUs and ASICs. VICR’s Factorized Power Architecture and Vertical Power Delivery target this bottleneck; POWI is not the pure point-of-load exposure.</p>
+        </div>
+      </div>
+      <div class="disclosure model-note"><strong>Architecture note.</strong> The companies can overlap in selected conversion stages, but they are not simple substitutes. A customer can use POWI high-voltage devices and Vicor downstream modules in the same overall system—or select competing architectures at either stage.</div>
+    </section>
+
+    <section>
+      <p class="micro">Evidence ladder</p>
+      <h2>Do not confuse reference design, design-in and revenue</h2>
+      <div class="table-wrap">
+        <table class="candidate-table">
+          <thead>
+            <tr>
+              <th>Evidence stage</th>
+              <th>POWI</th>
+              <th>VICR</th>
+              <th>Investment interpretation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Architecture relevance</td>
+              <td>1250V / 1700V PowiGaN for 800VDC.</td>
+              <td>FPA / VPD addresses high current density near compute.</td>
+              <td>Both technologies fit the direction of travel.</td>
+            </tr>
+            <tr>
+              <td>Ecosystem validation</td>
+              <td>Named by NVIDIA; collaborating on 800VDC.</td>
+              <td>Not named on NVIDIA’s current public partner page.</td>
+              <td>POWI has stronger direct public validation.</td>
+            </tr>
+            <tr>
+              <td>Product readiness</td>
+              <td>15W / 35W Kyber auxiliary PSU reference designs.</td>
+              <td>First-generation VPD products shipping; second generation being scaled.</td>
+              <td>POWI’s disclosed socket is narrow; VICR’s is broader but not 800VDC-specific.</td>
+            </tr>
+            <tr>
+              <td>Commercial proof</td>
+              <td>Management cites engagements and additional sockets; AI revenue undisclosed.</td>
+              <td>Q2 product revenue $112.9M; royalty revenue $30.4M; backlog $380M.</td>
+              <td>VICR has much stronger current financial proof.</td>
+            </tr>
+            <tr>
+              <td>Scaled 800VDC revenue</td>
+              <td>Unproven; broader high-voltage opportunity described as a couple of years away.</td>
+              <td>Unproven as a specifically identified 800VDC revenue stream.</td>
+              <td>Neither company has disclosed scaled Kyber-era 800VDC revenue.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <p class="micro">Company comparison</p>
+      <h2>One is a recovery plus option; the other is a premium execution story</h2>
+      <div class="table-wrap">
+        <table class="candidate-table">
+          <thead>
+            <tr>
+              <th>Metric</th>
+              <th>Power Integrations</th>
+              <th>Vicor</th>
+              <th>Read-through</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Latest price</td>
+              <td>$59.40</td>
+              <td>$192.27</td>
+              <td>Delayed SIP trades, 28 July 2026.</td>
+            </tr>
+            <tr>
+              <td>Latest reported revenue</td>
+              <td>$108.3M, +3% YoY</td>
+              <td>$143.4M, +49% YoY net revenue</td>
+              <td>POWI remains an industrial recovery; VICR is already accelerating.</td>
+            </tr>
+            <tr>
+              <td>Gross margin</td>
+              <td>52.6% GAAP</td>
+              <td>58.0%</td>
+              <td>VICR benefits from high-margin royalty revenue.</td>
+            </tr>
+            <tr>
+              <td>AI / HPC disclosure</td>
+              <td>No separate AI revenue.</td>
+              <td>HPC demand cited; product and royalty mix disclosed.</td>
+              <td>Neither gives customer- or platform-level AI revenue.</td>
+            </tr>
+            <tr>
+              <td>Balance sheet</td>
+              <td>$257.2M cash + short-term investments; no reported financial debt.</td>
+              <td>$453.6M cash; no reported financial debt.</td>
+              <td>Both can fund product development; VICR’s second fab raises the capital gate.</td>
+            </tr>
+            <tr>
+              <td>Next catalyst</td>
+              <td>Q2 results, 5 August 2026.</td>
+              <td>Backlog conversion, royalty cadence and second-fab plan.</td>
+              <td>POWI has the cleaner near-term evidence event.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <p class="micro">Capital and earnings-quality gate</p>
+      <h2>Strong cash positions do not make the valuations self-funding</h2>
+      <div class="capital-grid">
+        <div>
+          <span class="capital-label">POWI net cash + investments</span>
+          <strong>$257M</strong>
+          <p>At 31 March 2026.</p>
+        </div>
+        <div>
+          <span class="capital-label">POWI trailing FCF yield</span>
+          <strong>2.5%</strong>
+          <p>Derived from $84.5M trailing FCF.</p>
+        </div>
+        <div>
+          <span class="capital-label">VICR cash</span>
+          <strong>$454M</strong>
+          <p>At 30 June 2026.</p>
+        </div>
+        <div>
+          <span class="capital-label">VICR Q2 backlog</span>
+          <strong>$380M</strong>
+          <p>Up 145% year over year.</p>
+        </div>
+      </div>
+      <p>POWI’s capital intensity is manageable, but current earnings do not justify the equity value without recovery and new high-voltage sockets: trailing adjusted P/E is approximately 50× and enterprise value is about 6.9× trailing revenue. VICR has no financial debt and improving operating cash flow, but it is approaching full utilisation in its first ChiP fab and is planning a second facility. Any ownership case must include fab cost, utilisation and return on incremental capacity—not only backlog.</p>
+      <p>VICR’s reported Q2 EPS of $1.04 also included a $10.9 million tax benefit. Applying a 15% illustrative tax rate to pre-tax income produces approximately $0.69 per diluted share, making the reported headline a poor run-rate anchor. POWI’s Q1 GAAP EPS was $0.06 versus $0.25 adjusted, with restructuring and stock compensation driving much of the difference.</p>
+    </section>
+
+    <section>
+      <p class="micro">What is priced in</p>
+      <h2>Both equities require future evidence, for different reasons</h2>
+      <div class="table-wrap">
+        <table class="candidate-table valuation-table">
+          <thead>
+            <tr>
+              <th>Valuation lens</th>
+              <th>POWI</th>
+              <th>VICR</th>
+              <th>What must be true</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Market capitalisation</td>
+              <td>~$3.32B</td>
+              <td>~$8.83B</td>
+              <td>Derived from current price and latest reported share inputs.</td>
+            </tr>
+            <tr>
+              <td>EV / trailing net revenue</td>
+              <td>~6.9×</td>
+              <td>~17.7×</td>
+              <td>Both require growth; VICR requires sustained premium economics.</td>
+            </tr>
+            <tr>
+              <td>Earnings lens</td>
+              <td>~50× trailing adjusted EPS</td>
+              <td>~69× annualised normalised Q2 EPS</td>
+              <td>Neither is cheap on current earnings power.</td>
+            </tr>
+            <tr>
+              <td>Embedded operating path</td>
+              <td>Industrial recovery plus AI design wins.</td>
+              <td>Backlog conversion, royalty durability and successful capacity expansion.</td>
+              <td>A narrative miss can compress the multiple before revenue disappears.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="disclosure model-note"><strong>Valuation note.</strong> These are derived screening measures, not price targets. POWI trailing figures update FY2025 for Q1 2026; VICR net revenue excludes the 2025 patent-litigation settlement. VICR normalised EPS applies an illustrative 15% tax rate to Q2 pre-tax income and annualises one quarter, so it is a quality check rather than a forecast.</div>
+    </section>
+
+    <section>
+      <p class="micro">Catalyst and proof map</p>
+      <h2>The next evidence is observable</h2>
+      <div class="table-wrap">
+        <table class="candidate-table">
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th>Upgrade evidence</th>
+              <th>Remain watchlist</th>
+              <th>Falsifier</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>POWI</td>
+              <td>Q2 clears $117.5M revenue midpoint, margin holds, and management discloses a funded Kyber or SST design-in with credible production timing.</td>
+              <td>Industrial recovery continues but AI remains reference designs, engagements and TAM language.</td>
+              <td>Q2 misses, inventory fails to decline, or 800VDC commercial timing moves beyond the stated multi-year window.</td>
+            </tr>
+            <tr>
+              <td>VICR</td>
+              <td>Backlog converts while book-to-bill remains above 1×, royalty cadence recurs, and second-fab returns are quantified.</td>
+              <td>Revenue grows but customer/platform exposure, royalty concentration and fab economics remain opaque.</td>
+              <td>Backlog declines without conversion, royalty revenue proves episodic, or capex rises before utilisation and customer commitments are visible.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <p class="micro">Research priority</p>
+      <h2>How to use the pair</h2>
+      <div class="funnel decision-funnel">
+        <div class="advance">
+          <h3 class="status-a">VICR · operating proof leader</h3>
+          <p>Higher research priority for current AI-power monetisation. Do not chase the reported EPS: underwrite normalised tax, royalty recurrence, customer concentration and second-fab returns.</p>
+        </div>
+        <div class="gated">
+          <h3 class="status-b">POWI · catalyst watch</h3>
+          <p>Cleaner direct 800VDC ecosystem link and lower valuation than VICR, but current fundamentals are still driven by industrial recovery. Q2 is the immediate evidence gate.</p>
+        </div>
+        <div class="unproven">
+          <h3 class="status-c">Pair conclusion</h3>
+          <p>Do not buy both merely to “own 800VDC.” The exposures, timing and valuation risks differ. Wait for revenue attribution or customer-backed capacity evidence before upgrading either to a formal long recommendation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="micro">Primary-source register</p>
+      <h2>Evidence used</h2>
+      <ul class="source-list">
+        <li><strong>S1 · NVIDIA, 20 May 2025, current partner page checked 29 July 2026.</strong> 800VDC architecture, 2027 Kyber production timing, conversion path and published partner ecosystem. <a href="https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/">Architecture</a> · <a href="https://www.nvidia.com/en-gb/data-center/technologies/800-vdc-architecture/">Partners</a></li>
+        <li><strong>S2 · Power Integrations, 1 June 2026.</strong> 15W and 35W 1700V PowiGaN auxiliary-power reference designs optimised for NVIDIA Kyber. <a href="https://investors.power.com/news/news-details/2026/Power-Integrations-Unveils-Space-Saving-Ultra-Slim-Auxiliary-PSU-Reference-Designs-for-NVIDIA-Kyber-800-VDC-AI-Data-Center/default.aspx">Source</a></li>
+        <li><strong>S3 · Power Integrations Q1 2026 results and transcript, 7 May 2026.</strong> Financials, Q2 guidance, industrial demand, engagement scope and management’s timing for auxiliary, SST and broader high-voltage opportunities. <a href="https://investors.power.com/news/news-details/2026/Power-Integrations-Reports-First-Quarter-Financial-Results/default.aspx">Results</a> · <a href="https://s27.q4cdn.com/802031818/files/doc_financials/2026/q1/POWI-Q1-2026-Earnings-Transcript.pdf">Transcript</a></li>
+        <li><strong>S4 · Power Integrations Form 10-Q, quarter ended 31 March 2026.</strong> Revenue mix, customer and distribution concentration, cash, investments, inventory and operating risks. <a href="https://www.sec.gov/Archives/edgar/data/833640/000083364026000078/powi-20260331x10q.htm">Source</a></li>
+        <li><strong>S5 · Power Integrations, 13 October 2025.</strong> 1250V / 1700V PowiGaN claims and NVIDIA collaboration. <a href="https://investors.power.com/news/news-details/2025/Power-Integrations-Details-1250-V-and-1700-V-PowiGaN-Technology-for-Next-Generation-800-VDC-AI-Data-Centers/default.aspx">Source</a></li>
+        <li><strong>S6 · Power Integrations, 15 July 2026.</strong> Q2 results scheduled for 5 August 2026. <a href="https://investors.power.com/home/">IR calendar</a></li>
+        <li><strong>S7 · Vicor, 21 July 2026.</strong> Q2 revenue, royalty mix, margins, cash flow, cash, backlog, capacity utilisation and second-fab commentary. <a href="https://vicorcorporation.gcs-web.com/news-releases/news-release-details/vicor-corporation-reports-results-second-quarter-ended-june-15">Source</a></li>
+        <li><strong>S8 · Vicor, 26 May 2026.</strong> New OEM licence covering FPA, VPD and related patented power-system technology. <a href="https://vicorcorporation.gcs-web.com/news-releases/news-release-details/vicor-corporation-revises-q2-2026-revenue-guidance">Source</a></li>
+        <li><strong>S9 · Alpaca delayed SIP / IEX, captured 28 July 2026.</strong> POWI latest trade $59.40, VICR latest trade $192.27, and VICR post-result price path. <a href="https://alpaca.markets/data">Provider information</a></li>
+      </ul>
+    </section>
+
+    <div class="disclosure">
+      <strong>Research scope and limitations.</strong> This is independent public-market research for education, not personalised investment advice. Company technology, TAM, product-performance, capacity and timing statements are identified as management claims. NVIDIA’s published partner list is a point-in-time public disclosure; omission does not prove a company has no private design activity. Valuation measures are derived from cited market prices and reported financials. No consensus estimates or unsupported target prices are used because the connected FMP plan did not provide estimate access. The author holds no position disclosed in this report.
+    </div>
+  </main>
+  <footer>Research only. Not personalized financial advice.</footer>
+</body>
+</html>

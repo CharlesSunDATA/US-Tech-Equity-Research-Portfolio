@@ -45,6 +45,46 @@
       "research_date": "2026-07-29",
       "source_level": "A",
       "publication_scope": "original_public_research"
+    },
+    {
+      "path": "docs/reports/ai-data-centre-liquid-cooling-capacity-mod-nvt-vrt.html",
+      "approved": true,
+      "title": "AI Liquid Cooling Capacity: MOD vs NVT vs VRT",
+      "research_date": "2026-08-01",
+      "source_level": "A",
+      "publication_scope": "original_public_research"
+    },
+    {
+      "path": "docs/reports/ai-networking-1p6t-ethernet-optics.html",
+      "approved": true,
+      "title": "1.6T Ethernet and Low-Power Optics",
+      "research_date": "2026-08-01",
+      "source_level": "A",
+      "publication_scope": "original_public_research"
+    },
+    {
+      "path": "docs/reports/ai-data-centre-bring-your-own-power.html",
+      "approved": true,
+      "title": "AI Data Centres: Bring Your Own Power",
+      "research_date": "2026-08-01",
+      "source_level": "A",
+      "publication_scope": "original_public_research"
+    },
+    {
+      "path": "docs/reports/agentic-ai-memory-storage-hierarchy.html",
+      "approved": true,
+      "title": "Agentic AI Memory and Storage Hierarchy",
+      "research_date": "2026-08-01",
+      "source_level": "A",
+      "publication_scope": "original_public_research"
+    },
+    {
+      "path": "docs/reports/ai-data-centre-transient-power-energy-storage.html",
+      "approved": true,
+      "title": "GPU Transient Power and Energy Storage",
+      "research_date": "2026-08-01",
+      "source_level": "A",
+      "publication_scope": "original_public_research"
     }
   ]
 }
